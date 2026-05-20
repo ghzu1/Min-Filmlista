@@ -1,3 +1,35 @@
+.container {
+  max-width: 850px;
+  margin-top: 30px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-size: 32px;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.form-control {
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 42px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
 #movie-list {
   margin: 0 0 20px 0;
   padding: 0;
@@ -6,15 +38,17 @@
 #movie-list > li {
   list-style: none;
   background-color: #eee;
-  margin: 5px;
-  padding: 20px;
-  box-shadow: 0 0 5px #999;
+  margin: 8px 0;
+  padding: 14px 18px;
+  box-shadow: 0 0 5px #ccc;
+  font-size: 22px;
+  overflow: hidden;
 }
 
 #movie-list > li > img {
   float: right;
-  height: 25px;
-  margin-left: 5px;
+  height: 35px;
+  margin-left: 6px;
 }
 
 .delete-movie {
